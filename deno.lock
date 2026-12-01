@@ -16,7 +16,7 @@
     "npm:react-dom@^19.2.7": "19.2.7_react@19.2.7",
     "npm:react-hook-form@^7.81.0": "7.81.0_react@19.2.7",
     "npm:react-redux@^9.3.0": "9.3.0_@types+react@19.2.17_react@19.2.7_redux@5.0.1",
-    "npm:react-router-dom@^7.18.1": "7.18.2_react@19.2.7_react-dom@19.2.7__react@19.2.7",
+    "npm:react-router-dom@7.18.5": "7.18.5_react@19.2.7_react-dom@19.2.7__react@19.2.7",
     "npm:react@^19.2.7": "19.2.7",
     "npm:typescript@~6.0.2": "6.0.3",
     "npm:vite@~8.2.4": "8.2.4_@types+node@24.13.3",
@@ -669,16 +669,16 @@
         "redux"
       ]
     },
-    "react-router-dom@7.18.2_react@19.2.7_react-dom@19.2.7__react@19.2.7": {
-      "integrity": "sha512-AIKJ/jgGlFb3EbfCXk5Gzshiwt+l3mqbCrNjmEWMMjqQxNJ3svBa6bgzFyCC2Sw3RA0VWF1kg3uQf2OFhxb8hw==",
+    "react-router-dom@7.18.5_react@19.2.7_react-dom@19.2.7__react@19.2.7": {
+      "integrity": "sha512-9HcfDMU6JJ/fp6gJZYGwNE6RknVGS4kBjH1HkNw959mCJi70TVwdipQWv2FEol9uGpi+SZTFtVpJPtEQfayeOw==",
       "dependencies": [
         "react",
         "react-dom",
         "react-router"
       ]
     },
-    "react-router@7.18.2_react@19.2.7_react-dom@19.2.7__react@19.2.7": {
-      "integrity": "sha512-aUVMjFm3GAPTTZL7oYr5E7ETiqfQCHRLH+B+5afnICvf0r7kkK4eR6SMuwbSTJw/7t+12khT/Kahij49fqOCIg==",
+    "react-router@7.18.5_react@19.2.7_react-dom@19.2.7__react@19.2.7": {
+      "integrity": "sha512-dTgvcXDOrLPrlLHrcZAqWveiK1hMSqN+rGAJzegP8HtmNkfRxOoshGWBNX3ZJ0cZjOHkRdlUJtaIhZMLLyGyPw==",
       "dependencies": [
         "cookie",
         "react",
@@ -937,7 +937,7 @@
         "npm:react-dom@^19.2.7",
         "npm:react-hook-form@^7.81.0",
         "npm:react-redux@^9.3.0",
-        "npm:react-router-dom@^7.18.1",
+        "npm:react-router-dom@7.18.5",
         "npm:react@^19.2.7",
         "npm:typescript@~6.0.2",
         "npm:vite@~8.2.4",
