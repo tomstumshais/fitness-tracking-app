@@ -33,7 +33,8 @@ describe("exercise library", () => {
     await user.click(screen.getByRole("button", { name: "Barbell" }));
     expect(screen.getByText("EZ-Bar Biceps Curl")).toBeInTheDocument();
     expect(screen.getByText("EZ-Bar Reverse Curl")).toBeInTheDocument();
-    expect(screen.getByText("2 exercises")).toBeInTheDocument();
+    expect(screen.getByText("EZ-Bar Skull Crusher")).toBeInTheDocument();
+    expect(screen.getByText("3 exercises")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "+ Custom exercise" }));
     await user.type(
       screen.getByRole("textbox", { name: "Exercise name" }),
@@ -51,7 +52,7 @@ describe("exercise library", () => {
 
     expect(await screen.findByText("EZ-Bar Wide-Grip Curl"))
       .toBeInTheDocument();
-    expect(screen.getByText("3 exercises")).toBeInTheDocument();
+    expect(screen.getByText("4 exercises")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Custom" }));
     expect(screen.getByText("1 exercise")).toBeInTheDocument();
   });

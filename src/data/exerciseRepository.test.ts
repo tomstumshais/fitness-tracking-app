@@ -41,6 +41,12 @@ describe("exercise repository", () => {
         equipment: "barbell",
       }),
       expect.objectContaining({
+        id: "predefined:ez-bar-skull-crusher",
+        name: "EZ-Bar Skull Crusher",
+        equipment: "barbell",
+        muscleGroup: "arms",
+      }),
+      expect.objectContaining({
         name: "Dumbbell Single-Leg Standing Calf Raise",
         equipment: "dumbbell",
       }),

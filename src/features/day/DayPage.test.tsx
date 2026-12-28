@@ -163,6 +163,8 @@ describe("daily fitness events", () => {
     await user.click(screen.getByRole("button", { name: "Barbell" }));
     expect(screen.getByRole("button", { name: "EZ-Bar Reverse Curl" }))
       .toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "EZ-Bar Skull Crusher" }))
+      .toBeInTheDocument();
     await user.click(
       screen.getByRole("button", { name: "EZ-Bar Biceps Curl" }),
     );

@@ -136,6 +136,7 @@ export const predefinedExercises: Exercise[] = [
   exercise("spider-curl", "Spider Curl", "dumbbell", "arms"),
   exercise("ez-bar-biceps-curl", "EZ-Bar Biceps Curl", "barbell", "arms"),
   exercise("ez-bar-reverse-curl", "EZ-Bar Reverse Curl", "barbell", "arms"),
+  exercise("ez-bar-skull-crusher", "EZ-Bar Skull Crusher", "barbell", "arms"),
   exercise(
     "dumbbell-triceps-extension",
     "Dumbbell Triceps Extension",
